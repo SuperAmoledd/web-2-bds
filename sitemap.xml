@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://the-oneera.com/</loc>
+       <lastmod>2026-12-02T08:41:19+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://the-oneera.com/bang-gia.html</loc>
+       <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://the-oneera.com/phap-ly.html</loc>
+       <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
